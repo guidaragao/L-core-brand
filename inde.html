@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L-core Studio Pilates | Proposta de Identidade Visual</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Raleway:wght@200;300;400;500;600&family=Jost:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&family=Playfair+Display:wght@400;500;600&family=Libre+Baskerville:wght@400;700&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FAF9F7;
+    --noir: #0D0D0D;
+    --brown-dark: #5C4A3D;
+    --brown: #6B5548;
+    --brown-mid: #8B6F5E;
+    --salmon: #D4A190;
+    --rose: #C9A9A6;
+    --nude: #C9AFA0;
+    --beige: #D4C5B2;
+    --warm-beige: #E8DDD0;
+    --ice: #F0ECE3;
+    --gold: #C4A47C;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Raleway', sans-serif;
+    background: var(--bg);
+    color: var(--noir);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(212,161,144,0.12) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -15%;
+    left: -8%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(201,169,166,0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .hero-label {
+    font-size: 0.6rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--salmon);
+    font-weight: 400;
+    margin-bottom: 32px;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.2s forwards;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    letter-spacing: 0.12em;
+    color: var(--brown-dark);
+    margin-bottom: 8px;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.4s forwards;
+  }
+
+  .hero .sub {
+    font-family: 'Raleway', sans-serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--nude);
+    font-weight: 400;
+    margin-bottom: 48px;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.6s forwards;
+  }
+
+  .hero-client {
+    font-size: 0.78rem;
+    color: var(--brown-mid);
+    font-weight: 300;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.8s forwards;
+  }
+
+  .hero-client strong {
+    font-weight: 500;
+    color: var(--brown);
+  }
+
+  .hero-divider {
+    width: 40px;
+    height: 1px;
+    background: var(--rose);
+    margin: 28px auto;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 1s forwards;
+  }
+
+  .hero-date {
+    font-size: 0.65rem;
+    color: var(--beige);
+    letter-spacing: 0.15em;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 1.1s forwards;
+  }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.55rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--beige);
+    opacity: 0;
+    animation: fadeUp 0.8s ease 1.4s forwards;
+  }
+
+  .scroll-hint::after {
+    content: '';
+    display: block;
+    width: 1px;
+    height: 24px;
+    background: var(--beige);
+    margin: 8px auto 0;
+    animation: pulse 2s ease infinite;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+  }
+
+  /* ─── SECTIONS ─── */
+  .section {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 80px 24px;
+  }
+
+  .section-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    color: var(--beige);
+    font-weight: 400;
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    letter-spacing: 0.08em;
+    color: var(--brown-dark);
+    margin-bottom: 12px;
+  }
+
+  .section-desc {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: var(--brown-mid);
+    max-width: 600px;
+    line-height: 1.8;
+    margin-bottom: 48px;
+  }
+
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--warm-beige), transparent);
+    margin: 0 auto;
+  }
+
+  /* ─── DISCLAIMER ─── */
+  .disclaimer {
+    background: white;
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-bottom: 40px;
+    border-left: 4px solid var(--salmon);
+    box-shadow: 0 2px 16px rgba(0,0,0,0.03);
+  }
+
+  .disclaimer p {
+    font-size: 0.78rem;
+    font-weight: 300;
+    color: var(--brown-mid);
+    line-height: 1.8;
+  }
+
+  .disclaimer strong {
+    color: var(--brown);
+    font-weight: 500;
+  }
+
+  /* ─── LOGO GRID ─── */
+  .logo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+
+  .logo-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .logo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+  }
+
+  .logo-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background: white;
+    padding: 16px;
+  }
+
+  .logo-card .label {
+    padding: 14px 18px;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    color: var(--brown-mid);
+    font-weight: 400;
+    border-top: 1px solid var(--ice);
+  }
+
+  .logo-full {
+    grid-column: 1 / -1;
+  }
+
+  .logo-full img {
+    height: 340px;
+  }
+
+  /* ─── FONT OPTIONS ─── */
+  .font-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .font-card {
+    background: white;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.04);
+    transition: transform 0.2s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .font-card:hover {
+    transform: translateY(-2px);
+  }
+
+  .font-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+  }
+
+  .font-option-number {
+    font-size: 0.55rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--beige);
+    font-weight: 500;
+    margin-bottom: 16px;
+  }
+
+  .font-preview-main {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--brown-dark);
+    margin-bottom: 4px;
+    line-height: 1.2;
+  }
+
+  .font-preview-sub {
+    font-size: 0.72rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--nude);
+    margin-bottom: 20px;
+  }
+
+  .font-sample {
+    font-size: 0.9rem;
+    color: var(--brown-mid);
+    line-height: 1.8;
+    padding: 16px 0;
+    border-top: 1px solid var(--ice);
+  }
+
+  .font-name {
+    display: inline-block;
+    padding: 4px 12px;
+    background: var(--ice);
+    border-radius: 20px;
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    color: var(--brown);
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+    margin-top: 12px;
+    margin-right: 6px;
+  }
+
+  .font-rec {
+    display: inline-block;
+    padding: 4px 12px;
+    background: var(--salmon);
+    border-radius: 20px;
+    font-size: 0.55rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: white;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 500;
+    margin-top: 12px;
+  }
+
+  /* font specific styles */
+  .fc-1::after { background: var(--salmon); }
+  .fc-2::after { background: var(--rose); }
+  .fc-3::after { background: var(--beige); }
+  .fc-4::after { background: var(--gold); }
+
+  /* ─── PALETTE OPTIONS ─── */
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .palette-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.04);
+    transition: transform 0.2s ease;
+  }
+
+  .palette-card:hover {
+    transform: translateY(-2px);
+  }
+
+  .palette-strip {
+    display: flex;
+    height: 80px;
+  }
+
+  .palette-strip div {
+    flex: 1;
+    position: relative;
+  }
+
+  .palette-strip div::after {
+    content: attr(data-hex);
+    position: absolute;
+    bottom: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Raleway', sans-serif;
+    font-size: 0.5rem;
+    letter-spacing: 0.05em;
+    color: rgba(255,255,255,0.7);
+    white-space: nowrap;
+  }
+
+  .palette-strip div.light-text::after {
+    color: rgba(0,0,0,0.3);
+  }
+
+  .palette-info {
+    padding: 18px 20px;
+  }
+
+  .palette-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--brown-dark);
+    margin-bottom: 4px;
+  }
+
+  .palette-desc {
+    font-size: 0.7rem;
+    font-weight: 300;
+    color: var(--brown-mid);
+    line-height: 1.6;
+  }
+
+  .palette-rec {
+    display: inline-block;
+    padding: 3px 10px;
+    background: var(--salmon);
+    border-radius: 20px;
+    font-size: 0.52rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 500;
+    margin-top: 8px;
+  }
+
+  /* ─── NEXT STEPS ─── */
+  .steps-list {
+    counter-reset: step;
+  }
+
+  .step-item {
+    background: white;
+    border-radius: 12px;
+    padding: 24px 28px 24px 72px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.03);
+    position: relative;
+    font-size: 0.82rem;
+    font-weight: 300;
+    color: var(--brown-mid);
+    line-height: 1.7;
+    counter-increment: step;
+  }
+
+  .step-item::before {
+    content: counter(step, decimal-leading-zero);
+    position: absolute;
+    left: 24px;
+    top: 24px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: var(--beige);
+  }
+
+  .step-item strong {
+    color: var(--brown);
+    font-weight: 500;
+  }
+
+  /* ─── FOOTER ─── */
+  .footer {
+    text-align: center;
+    padding: 40px 24px;
+    border-top: 1px solid var(--warm-beige);
+    margin-top: 40px;
+  }
+
+  .footer-logo {
+    height: 40px;
+    margin-bottom: 12px;
+    opacity: 0.6;
+  }
+
+  .footer-text {
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    color: var(--beige);
+    font-weight: 400;
+  }
+
+  @media (max-width: 600px) {
+    .section { padding: 60px 20px; }
+    .logo-grid { grid-template-columns: 1fr; }
+    .logo-full img { height: 240px; }
+    .palette-grid { grid-template-columns: 1fr; }
+    .font-preview-main { font-size: 1.8rem; }
+    .step-item { padding-left: 60px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero">
+  <div class="hero-label">Proposta de Identidade Visual</div>
+  <h1>L-core</h1>
+  <div class="sub">Studio Pilates</div>
+  <div class="hero-client">Preparado com carinho para <strong>Laís Strommer</strong></div>
+  <div class="hero-divider"></div>
+  <div class="hero-date">Março 2026</div>
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ LOGOS ═══════════ -->
+<section class="section" id="logos">
+  <div class="section-number">01</div>
+  <div class="section-title">Propostas de Logo</div>
+  <div class="section-desc">
+    Estas são apenas propostas iniciais para nos direcionar a um caminho. Nenhuma delas é a versão final. A ideia é identificar qual direção visual te agrada mais para então refinarmos juntas até chegar na logo perfeita.
+  </div>
+
+  <div class="disclaimer">
+    <p><strong>Importante:</strong> As imagens abaixo são rascunhos gerados por inteligência artificial como ponto de partida criativo. A logo final será redesenhada do zero em vetor, com acabamento profissional, proporções exatas e variações completas (cor, P&B, ícone, horizontal, vertical).</p>
+  </div>
+
+  <div class="logo-grid">
+    <div class="logo-card">
+      <img src="https://amigosdaordemterceira.com/wp-content/uploads/2026/03/ChatGPT-Image-Mar-16-2026-03_19_56-AM.png" alt="Proposta A" loading="lazy">
+      <div class="label">Proposta A — Silhueta gestual, traço fluido</div>
+    </div>
+    <div class="logo-card">
+      <img src="https://amigosdaordemterceira.com/wp-content/uploads/2026/03/ChatGPT-Image-Mar-16-2026-03_20_06-AM.png" alt="Proposta B" loading="lazy">
+      <div class="label">Proposta B — L como corpo em movimento</div>
+    </div>
+    <div class="logo-card">
+      <img src="https://amigosdaordemterceira.com/wp-content/uploads/2026/03/openart-elegant-minimalist-logo-for-l-core-studio-pilates-on-white-background-abovled-silhouettes-no-clipart-no-gradients-flat-vector-that-looks-hand-drawn_qO6Ty1Fp_upscaled-scaled.jpg" alt="Proposta C" loading="lazy">
+      <div class="label">Proposta C — Line art elegante, teaser</div>
+    </div>
+    <div class="logo-card">
+      <img src="https://amigosdaordemterceira.com/wp-content/uploads/2026/03/openart-minimalist-elegant-logo-for-l-core-studio-pilates-on-white-background-the-e-flat-vector-no-gradients-no-shadows-clean-enough-to-embroider-on-fabric_vcE7d3kv_upscaled-scaled.jpg" alt="Proposta D" loading="lazy">
+      <div class="label">Proposta D — Onda suave, tipografia clean</div>
+    </div>
+    <div class="logo-card logo-full">
+      <img src="https://amigosdaordemterceira.com/wp-content/uploads/2026/03/openart-elegant-minimalist-logo-for-l-core-studio-pilates-on-white-background-the-is-simultaneously-a-letter-and-a-body-sophisticated-ownable-unforgettable_TnqwZVcd_upscaled-scaled.jpg" alt="Proposta E" loading="lazy">
+      <div class="label">Proposta E — Composição completa, L integrado ao corpo</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ FONTES ═══════════ -->
+<section class="section" id="fontes">
+  <div class="section-number">02</div>
+  <div class="section-title">Propostas de Tipografia</div>
+  <div class="section-desc">
+    A fonte é a alma da marca. Cada opção abaixo traz uma personalidade diferente. Todas são legíveis, sofisticadas e sérias, sem nenhuma cursiva.
+  </div>
+
+  <div class="font-grid">
+
+    <!-- FONT 1 -->
+    <div class="font-card fc-1">
+      <div class="font-option-number">Opção A</div>
+      <div class="font-preview-main" style="font-family: 'Jost', sans-serif; font-weight: 400;">L-core</div>
+      <div class="font-preview-sub" style="font-family: 'Jost', sans-serif; font-weight: 300;">Studio Pilates</div>
+      <div class="font-sample" style="font-family: 'Jost', sans-serif; font-weight: 300;">
+        Geometria pura com alma. Jost é limpa, moderna e tem personalidade sem gritar. Perfeita pra quem quer sofisticação sem ser fria.
+      </div>
+      <span class="font-name">Jost</span>
+      <span class="font-rec">Recomendada</span>
+    </div>
+
+    <!-- FONT 2 -->
+    <div class="font-card fc-2">
+      <div class="font-option-number">Opção B</div>
+      <div class="font-preview-main" style="font-family: 'Outfit', sans-serif; font-weight: 400;">L-core</div>
+      <div class="font-preview-sub" style="font-family: 'Outfit', sans-serif; font-weight: 300;">Studio Pilates</div>
+      <div class="font-sample" style="font-family: 'Outfit', sans-serif; font-weight: 300;">
+        Suave e contemporânea. Outfit tem cantos arredondados que transmitem acolhimento, mas mantém a seriedade. Boa leitura em qualquer tamanho.
+      </div>
+      <span class="font-name">Outfit</span>
+    </div>
+
+    <!-- FONT 3 -->
+    <div class="font-card fc-3">
+      <div class="font-option-number">Opção C</div>
+      <div class="font-preview-main" style="font-family: 'Montserrat', sans-serif; font-weight: 500;">L-core</div>
+      <div class="font-preview-sub" style="font-family: 'Montserrat', sans-serif; font-weight: 300;">Studio Pilates</div>
+      <div class="font-sample" style="font-family: 'Montserrat', sans-serif; font-weight: 300;">
+        Clássica e versátil. Montserrat é uma escolha segura, reconhecível e profissional. Funciona muito bem em sinalização e materiais impressos.
+      </div>
+      <span class="font-name">Montserrat</span>
+    </div>
+
+    <!-- FONT 4 -->
+    <div class="font-card fc-4">
+      <div class="font-option-number">Opção D</div>
+      <div class="font-preview-main" style="font-family: 'DM Serif Display', serif; font-weight: 400;">L-core</div>
+      <div class="font-preview-sub" style="font-family: 'DM Sans', sans-serif; font-weight: 300;">Studio Pilates</div>
+      <div class="font-sample" style="font-family: 'DM Sans', sans-serif; font-weight: 300;">
+        Combinação serifada + sem serifa. DM Serif Display no nome traz elegância editorial, enquanto DM Sans no subtítulo mantém a leveza. Ideal se quiser um toque mais premium.
+      </div>
+      <span class="font-name">DM Serif Display + DM Sans</span>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ PALETAS ═══════════ -->
+<section class="section" id="paletas">
+  <div class="section-number">03</div>
+  <div class="section-title">Propostas de Paleta de Cores</div>
+  <div class="section-desc">
+    Todas dentro do universo nude, elegante e quente que você pediu. Cada paleta tem uma personalidade levemente diferente.
+  </div>
+
+  <div class="palette-grid">
+
+    <!-- PALETTE A -->
+    <div class="palette-card">
+      <div class="palette-strip">
+        <div style="background: #FFFFFF;" data-hex="#FFF" class="light-text"></div>
+        <div style="background: #F0ECE3;" data-hex="#F0ECE3" class="light-text"></div>
+        <div style="background: #D4C5B2;" data-hex="#D4C5B2" class="light-text"></div>
+        <div style="background: #D4A190;" data-hex="#D4A190"></div>
+        <div style="background: #5C4A3D;" data-hex="#5C4A3D"></div>
+      </div>
+      <div class="palette-info">
+        <div class="palette-name">Nude Clássica</div>
+        <div class="palette-desc">A mais neutra e atemporal. Branco, gelo, bege, salmão e marrom escuro. Elegância sem risco.</div>
+        <span class="palette-rec">Recomendada</span>
+      </div>
+    </div>
+
+    <!-- PALETTE B -->
+    <div class="palette-card">
+      <div class="palette-strip">
+        <div style="background: #FAF9F7;" data-hex="#FAF9F7" class="light-text"></div>
+        <div style="background: #E8DDD0;" data-hex="#E8DDD0" class="light-text"></div>
+        <div style="background: #C9A9A6;" data-hex="#C9A9A6"></div>
+        <div style="background: #D4A0A0;" data-hex="#D4A0A0"></div>
+        <div style="background: #6B5548;" data-hex="#6B5548"></div>
+      </div>
+      <div class="palette-info">
+        <div class="palette-name">Rosa Poético</div>
+        <div class="palette-desc">Mais quente e feminina, com dois tons de rosa (dusty rose + rosa suave). Delicada mas com presença.</div>
+      </div>
+    </div>
+
+    <!-- PALETTE C -->
+    <div class="palette-card">
+      <div class="palette-strip">
+        <div style="background: #FFFFFF;" data-hex="#FFF" class="light-text"></div>
+        <div style="background: #F5F0E8;" data-hex="#F5F0E8" class="light-text"></div>
+        <div style="background: #C9AFA0;" data-hex="#C9AFA0"></div>
+        <div style="background: #C4A47C;" data-hex="#C4A47C"></div>
+        <div style="background: #5C4A3D;" data-hex="#5C4A3D"></div>
+      </div>
+      <div class="palette-info">
+        <div class="palette-name">Nude Dourada</div>
+        <div class="palette-desc">Toque de gold no lugar do salmão puro. Mais luxuosa, remete a bronze e luz dourada. Ideal para uma marca premium.</div>
+      </div>
+    </div>
+
+    <!-- PALETTE D -->
+    <div class="palette-card">
+      <div class="palette-strip">
+        <div style="background: #FAF9F7;" data-hex="#FAF9F7" class="light-text"></div>
+        <div style="background: #E8DDD0;" data-hex="#E8DDD0" class="light-text"></div>
+        <div style="background: #D4A190;" data-hex="#D4A190"></div>
+        <div style="background: #8B6F5E;" data-hex="#8B6F5E"></div>
+        <div style="background: #3D2E24;" data-hex="#3D2E24"></div>
+      </div>
+      <div class="palette-info">
+        <div class="palette-name">Terra Profunda</div>
+        <div class="palette-desc">Mais séria e grounded. Marrons profundos que transmitem força e estabilidade. Salmão como único ponto de suavidade.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ PRÓXIMOS PASSOS ═══════════ -->
+<section class="section" id="passos">
+  <div class="section-number">04</div>
+  <div class="section-title">Próximos Passos</div>
+  <div class="section-desc">
+    Depois que você escolher as direções que mais gostou, seguimos assim:
+  </div>
+
+  <div class="steps-list">
+    <div class="step-item">
+      <strong>Escolha a direção da logo</strong> — Qual proposta (ou combinação de elementos) mais te agradou? Não precisa ser uma só, pode ser "gostei do traço da A com a composição da E".
+    </div>
+    <div class="step-item">
+      <strong>Escolha a tipografia</strong> — Qual fonte combina mais com a identidade que você imagina pro L-core?
+    </div>
+    <div class="step-item">
+      <strong>Escolha a paleta</strong> — Qual conjunto de cores representa melhor o seu estúdio?
+    </div>
+    <div class="step-item">
+      <strong>Refinamento</strong> — Com suas escolhas, redesenho a logo em vetor profissional, ajusto proporções, testo em diferentes tamanhos e aplico a tipografia e cores finais.
+    </div>
+    <div class="step-item">
+      <strong>Entrega final</strong> — Logo em todas as variações (colorida, P&B, ícone, horizontal, vertical), arquivos PNG, SVG e PDF, pronta pra usar em tudo.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <img src="https://amigosdaordemterceira.com/wp-content/uploads/2026/03/LOGO-FUNDO-T.png" alt="Ingrid Aragão" class="footer-logo">
+  <div class="footer-text">Ingrid Aragão &nbsp;·&nbsp; Where code meets art &nbsp;·&nbsp; 2026</div>
+</footer>
+
+</body>
+</html>
